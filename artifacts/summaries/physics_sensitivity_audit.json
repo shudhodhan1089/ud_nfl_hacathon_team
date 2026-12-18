@@ -1,0 +1,810 @@
+{
+  "schema_version": "1.1.0",
+  "generated_utc": "2026-12-18T06:30:27Z",
+  "rejected_attempts": [
+    {
+      "sample": 1,
+      "combine_position": "TE",
+      "draft_year": 2024,
+      "canonical_drill_name": "BLOCK_EXPLOSION",
+      "reason": "STATIONARY_OR_NO_START",
+      "n_raw_frames": 37,
+      "peak_speed_yd_s": 0.9723809523142853
+    },
+    {
+      "sample": 2,
+      "combine_position": "OL",
+      "draft_year": 2024,
+      "canonical_drill_name": "THREE_CONE_DRILL",
+      "reason": "STATIONARY_OR_NO_START",
+      "n_raw_frames": 10,
+      "peak_speed_yd_s": 0.8943809522000005
+    },
+    {
+      "sample": 3,
+      "combine_position": "OL",
+      "draft_year": 2025,
+      "canonical_drill_name": "SHORT_SHUTTLE",
+      "reason": "STATIONARY_OR_NO_START",
+      "n_raw_frames": 19,
+      "peak_speed_yd_s": 0.6818343878285711
+    }
+  ],
+  "stratified_qa_plots_generated": [
+    "STRAT_DB_BACK_PEDAL_AND_TRANSITION_45_DEGREE_REACTION_2023.png",
+    "STRAT_DB_BACK_PEDAL_AND_TRANSITION_45_DEGREE_REACTION_2024.png",
+    "STRAT_DB_BACK_PEDAL_AND_TRANSITION_45_DEGREE_REACTION_2025.png",
+    "STRAT_DB_BOX_DRILL_2023.png",
+    "STRAT_DB_BOX_DRILL_2024.png",
+    "STRAT_DB_BOX_DRILL_2025.png",
+    "STRAT_TE_GAUNTLET_DRILL_2023.png",
+    "STRAT_TE_GAUNTLET_DRILL_2024.png",
+    "STRAT_TE_GAUNTLET_DRILL_2025.png",
+    "STRAT_TE_IN_ROUTE_LEFT_2023.png",
+    "STRAT_TE_IN_ROUTE_LEFT_2024.png",
+    "STRAT_TE_IN_ROUTE_LEFT_2025.png"
+  ],
+  "db_45_transition_boundary_investigation": {
+    "2023": {
+      "n_attempts": 69,
+      "frames_p10_p50_p90": [
+        105.0,
+        116.0,
+        132.4
+      ],
+      "duration_s_p10_p50_p90": [
+        10.400000095367432,
+        11.5,
+        13.139999914169312
+      ],
+      "s_start_med": 0.523333333,
+      "s_end_med": 7.983333333,
+      "s_peak_med": 9.36,
+      "net_start_to_end_hdg_deg_p10_p50_p90": [
+        163.23135896399998,
+        173.45078545,
+        178.65212337399998
+      ]
+    },
+    "2024": {
+      "n_attempts": 99,
+      "frames_p10_p50_p90": [
+        56.0,
+        60.0,
+        64.0
+      ],
+      "duration_s_p10_p50_p90": [
+        5.5,
+        5.900000095367432,
+        6.299999952316284
+      ],
+      "s_start_med": 0.563333333,
+      "s_end_med": 9.09,
+      "s_peak_med": 9.113333333,
+      "net_start_to_end_hdg_deg_p10_p50_p90": [
+        28.24504900200002,
+        39.51581268000001,
+        53.30913703800001
+      ]
+    },
+    "2025": {
+      "n_attempts": 73,
+      "frames_p10_p50_p90": [
+        93.0,
+        101.0,
+        111.8
+      ],
+      "duration_s_p10_p50_p90": [
+        9.200000047683716,
+        10.0,
+        11.079999923706055
+      ],
+      "s_start_med": 0.696600437,
+      "s_end_med": 7.88827006,
+      "s_peak_med": 9.044692993,
+      "net_start_to_end_hdg_deg_p10_p50_p90": [
+        160.17067882999999,
+        172.02301580000005,
+        178.872371058
+      ]
+    }
+  },
+  "zero_recovery_time_audit": {
+    "total_recovered_attempts": 3803,
+    "zero_second_recoveries_retention_ge_80pct": 1304,
+    "fraction_zero": 0.3428871943202735
+  },
+  "sensitivity": {
+    "sg5_vs_raw": {
+      "peak_speed_yd_s": {
+        "n_pairs": 3324,
+        "spearman_rho": 0.9999931531442237,
+        "median_abs_diff": 0.0019999997142856607,
+        "p95_abs_diff": 0.008857142974289366
+      },
+      "burst_accel_p80_yd_s2": {
+        "n_pairs": 3315,
+        "spearman_rho": 0.9971542836327044,
+        "median_abs_diff": 0.024058807600665588,
+        "p95_abs_diff": 0.12409104300175515
+      },
+      "decel_mag_median_yd_s2": {
+        "n_pairs": 2555,
+        "spearman_rho": 0.9970144161016251,
+        "median_abs_diff": 0.021280308580202245,
+        "p95_abs_diff": 0.20725787718063632
+      },
+      "turn_duration_s": {
+        "n_pairs": 2225,
+        "spearman_rho": 0.9954064453673139,
+        "median_abs_diff": 0.0,
+        "p95_abs_diff": 0.0
+      },
+      "speed_retention_ratio": {
+        "n_pairs": 2225,
+        "spearman_rho": 0.9911011960489031,
+        "median_abs_diff": 0.0018876280295738734,
+        "p95_abs_diff": 0.03154971853606566
+      },
+      "reaccel_1s_delta_yd_s": {
+        "n_pairs": 2163,
+        "spearman_rho": 0.9910090106149859,
+        "median_abs_diff": 0.013159969800003779,
+        "p95_abs_diff": 0.19021904758857305
+      },
+      "time_to_recover_80pct_s": {
+        "n_pairs": 2192,
+        "spearman_rho": 0.99360779109573,
+        "median_abs_diff": 0.0,
+        "p95_abs_diff": 0.09999990463256836
+      }
+    },
+    "sg5_vs_sg7": {
+      "peak_speed_yd_s": {
+        "n_pairs": 3324,
+        "spearman_rho": 0.9999929669873221,
+        "median_abs_diff": 0.0018730152857155957,
+        "p95_abs_diff": 0.009753230004530433
+      },
+      "burst_accel_p80_yd_s2": {
+        "n_pairs": 3315,
+        "spearman_rho": 0.9962203220532014,
+        "median_abs_diff": 0.028253902602791925,
+        "p95_abs_diff": 0.1482455441962391
+      },
+      "decel_mag_median_yd_s2": {
+        "n_pairs": 2556,
+        "spearman_rho": 0.9953829124397355,
+        "median_abs_diff": 0.027341051844282482,
+        "p95_abs_diff": 0.32443675019350615
+      },
+      "turn_duration_s": {
+        "n_pairs": 2232,
+        "spearman_rho": 0.9765930725464793,
+        "median_abs_diff": 0.0,
+        "p95_abs_diff": 0.0
+      },
+      "speed_retention_ratio": {
+        "n_pairs": 2232,
+        "spearman_rho": 0.9544810519179918,
+        "median_abs_diff": 0.004173854633449631,
+        "p95_abs_diff": 0.03856837457968767
+      },
+      "reaccel_1s_delta_yd_s": {
+        "n_pairs": 2170,
+        "spearman_rho": 0.9577411187441829,
+        "median_abs_diff": 0.020692894095231118,
+        "p95_abs_diff": 0.24723636042119335
+      },
+      "time_to_recover_80pct_s": {
+        "n_pairs": 2199,
+        "spearman_rho": 0.9655070965835282,
+        "median_abs_diff": 0.0,
+        "p95_abs_diff": 0.10000014305114746
+      }
+    },
+    "turn_rate_30_vs_20": {
+      "turn_duration_s": {
+        "n_pairs": 2092,
+        "spearman_rho": 0.8009078841098762,
+        "median_abs_diff": 0.2999999523162842,
+        "p95_abs_diff": 1.7000000476837158
+      },
+      "speed_retention_ratio": {
+        "n_pairs": 2092,
+        "spearman_rho": 0.9228409508369974,
+        "median_abs_diff": 0.0,
+        "p95_abs_diff": 0.15253173379805865
+      },
+      "reaccel_1s_delta_yd_s": {
+        "n_pairs": 2027,
+        "spearman_rho": 0.8936428318231341,
+        "median_abs_diff": 0.0,
+        "p95_abs_diff": 1.6751809526828545
+      },
+      "time_to_recover_80pct_s": {
+        "n_pairs": 2051,
+        "spearman_rho": 0.8958594341348028,
+        "median_abs_diff": 0.0,
+        "p95_abs_diff": 0.40000009536743164
+      }
+    },
+    "turn_rate_30_vs_45": {
+      "turn_duration_s": {
+        "n_pairs": 2105,
+        "spearman_rho": 0.7606924662498061,
+        "median_abs_diff": 0.2999999523162842,
+        "p95_abs_diff": 1.1999998092651367
+      },
+      "speed_retention_ratio": {
+        "n_pairs": 2105,
+        "spearman_rho": 0.9376807409326,
+        "median_abs_diff": 0.0,
+        "p95_abs_diff": 0.11718757009646323
+      },
+      "reaccel_1s_delta_yd_s": {
+        "n_pairs": 2073,
+        "spearman_rho": 0.8943008023676684,
+        "median_abs_diff": 0.0,
+        "p95_abs_diff": 1.5312380951771427
+      },
+      "time_to_recover_80pct_s": {
+        "n_pairs": 2075,
+        "spearman_rho": 0.9110463393464422,
+        "median_abs_diff": 0.0,
+        "p95_abs_diff": 0.3000001907348633
+      }
+    },
+    "brake_thresh_05_vs_03": {
+      "decel_mag_median_yd_s2": {
+        "n_pairs": 2565,
+        "spearman_rho": 0.9562169122801615,
+        "median_abs_diff": 0.07928438578418806,
+        "p95_abs_diff": 0.6169999613545348
+      }
+    },
+    "brake_thresh_05_vs_10": {
+      "decel_mag_median_yd_s2": {
+        "n_pairs": 2212,
+        "spearman_rho": 0.844814025344134,
+        "median_abs_diff": 0.2500427516197683,
+        "p95_abs_diff": 1.3397613777494914
+      }
+    },
+    "gap_threshold_attempts_triggered": {
+      "0.12": 0,
+      "0.15": 0,
+      "0.20": 0
+    }
+  },
+  "within_player_repeatability": {
+    "DB|BACK_PEDAL_AND_TRANSITION_45_DEGREE_REACTION": {
+      "n_players_with_2plus_attempts": 119,
+      "metrics": {
+        "peak_speed_yd_s": {
+          "n_pairs": 119,
+          "spearman_rho": 0.5322105113231733,
+          "median_abs_diff": 0.3834285714571415,
+          "p95_abs_diff": 0.8186573692314273
+        },
+        "burst_accel_p80_yd_s2": {
+          "n_pairs": 119,
+          "spearman_rho": 0.3004842615012107,
+          "median_abs_diff": 0.24942358340242343,
+          "p95_abs_diff": 0.7742857767917373
+        },
+        "decel_mag_median_yd_s2": {
+          "n_pairs": 70,
+          "spearman_rho": 0.31106639839034206,
+          "median_abs_diff": 0.42833441232893765,
+          "p95_abs_diff": 1.526461743241233
+        },
+        "speed_retention_ratio": {
+          "n_pairs": 69,
+          "spearman_rho": 0.18600657654366093,
+          "median_abs_diff": 0.1176823391011041,
+          "p95_abs_diff": 0.3995962526445855
+        },
+        "time_to_recover_80pct_s": {
+          "n_pairs": 67,
+          "spearman_rho": 0.17316127189538513,
+          "median_abs_diff": 0.20000004768371582,
+          "p95_abs_diff": 1.1100000619888293
+        }
+      }
+    },
+    "DB|FORTY_YARD_DASH": {
+      "n_players_with_2plus_attempts": 93,
+      "metrics": {
+        "peak_speed_yd_s": {
+          "n_pairs": 93,
+          "spearman_rho": 0.9112231804482109,
+          "median_abs_diff": 0.06619047314285886,
+          "p95_abs_diff": 0.23828571325714587
+        },
+        "burst_accel_p80_yd_s2": {
+          "n_pairs": 93,
+          "spearman_rho": 0.34854226970248575,
+          "median_abs_diff": 0.3329223331622124,
+          "p95_abs_diff": 1.9385708303059845
+        }
+      }
+    },
+    "DB|LINE_DRILL": {
+      "n_players_with_2plus_attempts": 99,
+      "metrics": {
+        "peak_speed_yd_s": {
+          "n_pairs": 99,
+          "spearman_rho": 0.4908843537414966,
+          "median_abs_diff": 0.362285714285707,
+          "p95_abs_diff": 1.2291714283628616
+        },
+        "burst_accel_p80_yd_s2": {
+          "n_pairs": 99,
+          "spearman_rho": 0.33403834260977117,
+          "median_abs_diff": 0.4214289459256406,
+          "p95_abs_diff": 1.446527992344896
+        },
+        "decel_mag_median_yd_s2": {
+          "n_pairs": 15,
+          "spearman_rho": 0.5357142857142856,
+          "median_abs_diff": 0.32547709913030154,
+          "p95_abs_diff": 0.8060240607982676
+        }
+      }
+    },
+    "DL|FORTY_YARD_DASH": {
+      "n_players_with_2plus_attempts": 84,
+      "metrics": {
+        "peak_speed_yd_s": {
+          "n_pairs": 84,
+          "spearman_rho": 0.9724815227295738,
+          "median_abs_diff": 0.08533333440000135,
+          "p95_abs_diff": 0.27551904456428583
+        },
+        "burst_accel_p80_yd_s2": {
+          "n_pairs": 84,
+          "spearman_rho": 0.6819074617798926,
+          "median_abs_diff": 0.27497042196003196,
+          "p95_abs_diff": 0.9599234105337867
+        }
+      }
+    },
+    "DL|PASS_RUSH_DRILL": {
+      "n_players_with_2plus_attempts": 106,
+      "metrics": {
+        "peak_speed_yd_s": {
+          "n_pairs": 106,
+          "spearman_rho": 0.7096909086328942,
+          "median_abs_diff": 0.16138616704285713,
+          "p95_abs_diff": 0.7689047619071414
+        },
+        "burst_accel_p80_yd_s2": {
+          "n_pairs": 106,
+          "spearman_rho": 0.25331385243217375,
+          "median_abs_diff": 0.3946437767584998,
+          "p95_abs_diff": 1.2364297799542368
+        },
+        "decel_mag_median_yd_s2": {
+          "n_pairs": 62,
+          "spearman_rho": 0.26841429326886757,
+          "median_abs_diff": 0.17108774149686212,
+          "p95_abs_diff": 0.7051685555881014
+        },
+        "speed_retention_ratio": {
+          "n_pairs": 64,
+          "spearman_rho": 0.1986829343805403,
+          "median_abs_diff": 0.0,
+          "p95_abs_diff": 0.06741763035300637
+        },
+        "time_to_recover_80pct_s": {
+          "n_pairs": 64,
+          "spearman_rho": null,
+          "median_abs_diff": 0.0,
+          "p95_abs_diff": 0.0
+        }
+      }
+    },
+    "DL|RUN_THE_HOOP_DRILL": {
+      "n_players_with_2plus_attempts": 10,
+      "metrics": {
+        "peak_speed_yd_s": {
+          "n_pairs": 10,
+          "spearman_rho": 0.6363636363636362,
+          "median_abs_diff": 0.39431357937142675,
+          "p95_abs_diff": 1.5352169100428594
+        },
+        "burst_accel_p80_yd_s2": {
+          "n_pairs": 10,
+          "spearman_rho": 0.33333333333333326,
+          "median_abs_diff": 0.3696544424511474,
+          "p95_abs_diff": 0.910075276610607
+        },
+        "decel_mag_median_yd_s2": {
+          "n_pairs": 10,
+          "spearman_rho": 0.01818181818181818,
+          "median_abs_diff": 0.22317790755868439,
+          "p95_abs_diff": 0.9714634995403493
+        },
+        "speed_retention_ratio": {
+          "n_pairs": 10,
+          "spearman_rho": 0.17575757575757575,
+          "median_abs_diff": 0.028498473282134562,
+          "p95_abs_diff": 0.35342121497314966
+        },
+        "time_to_recover_80pct_s": {
+          "n_pairs": 10,
+          "spearman_rho": 0.34375671406388925,
+          "median_abs_diff": 0.25,
+          "p95_abs_diff": 1.72500009536743
+        }
+      }
+    },
+    "DL|SHORT_ZONE_BREAKS": {
+      "n_players_with_2plus_attempts": 39,
+      "metrics": {
+        "peak_speed_yd_s": {
+          "n_pairs": 39,
+          "spearman_rho": 0.20850202429149797,
+          "median_abs_diff": 0.5572380955428624,
+          "p95_abs_diff": 1.4833904761257155
+        },
+        "burst_accel_p80_yd_s2": {
+          "n_pairs": 38,
+          "spearman_rho": 0.4445781814202867,
+          "median_abs_diff": 0.2879503179972067,
+          "p95_abs_diff": 1.1568755665598565
+        },
+        "decel_mag_median_yd_s2": {
+          "n_pairs": 38,
+          "spearman_rho": 0.16555421818579713,
+          "median_abs_diff": 0.5864284881950015,
+          "p95_abs_diff": 2.181332820489268
+        },
+        "speed_retention_ratio": {
+          "n_pairs": 35,
+          "spearman_rho": -0.25882352941176473,
+          "median_abs_diff": 0.4716548477349778,
+          "p95_abs_diff": 0.7262807076077898
+        },
+        "time_to_recover_80pct_s": {
+          "n_pairs": 35,
+          "spearman_rho": 0.05904444815379245,
+          "median_abs_diff": 0.5999999046325684,
+          "p95_abs_diff": 0.7999999523162842
+        }
+      }
+    },
+    "DL|THREE_CONE_DRILL": {
+      "n_players_with_2plus_attempts": 12,
+      "metrics": {
+        "peak_speed_yd_s": {
+          "n_pairs": 12,
+          "spearman_rho": 0.06993006993006995,
+          "median_abs_diff": 0.7103574617857142,
+          "p95_abs_diff": 3.195904761778572
+        },
+        "burst_accel_p80_yd_s2": {
+          "n_pairs": 12,
+          "spearman_rho": 0.39860139860139865,
+          "median_abs_diff": 0.3026194306503054,
+          "p95_abs_diff": 1.4137868836512837
+        },
+        "decel_mag_median_yd_s2": {
+          "n_pairs": 12,
+          "spearman_rho": 0.20979020979020982,
+          "median_abs_diff": 0.5230507923544954,
+          "p95_abs_diff": 1.3635241518526717
+        },
+        "speed_retention_ratio": {
+          "n_pairs": 12,
+          "spearman_rho": 0.44755244755244755,
+          "median_abs_diff": 0.037733391750847264,
+          "p95_abs_diff": 0.11762654088105857
+        },
+        "time_to_recover_80pct_s": {
+          "n_pairs": 12,
+          "spearman_rho": 0.5215842470060481,
+          "median_abs_diff": 2.384185791015625e-07,
+          "p95_abs_diff": 0.10000001192092896
+        }
+      }
+    },
+    "TE|CORNER_ROUTE": {
+      "n_players_with_2plus_attempts": 29,
+      "metrics": {
+        "peak_speed_yd_s": {
+          "n_pairs": 29,
+          "spearman_rho": 0.6192118226600983,
+          "median_abs_diff": 0.217619047085714,
+          "p95_abs_diff": 0.4573609020457137
+        },
+        "burst_accel_p80_yd_s2": {
+          "n_pairs": 29,
+          "spearman_rho": -0.01379310344827586,
+          "median_abs_diff": 0.3761963142574949,
+          "p95_abs_diff": 0.9647610097996854
+        },
+        "decel_mag_median_yd_s2": {
+          "n_pairs": 29,
+          "spearman_rho": -0.07832512315270934,
+          "median_abs_diff": 0.6712983968174591,
+          "p95_abs_diff": 2.1591994828931638
+        }
+      }
+    },
+    "TE|FORTY_YARD_DASH": {
+      "n_players_with_2plus_attempts": 32,
+      "metrics": {
+        "peak_speed_yd_s": {
+          "n_pairs": 32,
+          "spearman_rho": 0.8790322580645162,
+          "median_abs_diff": 0.06319047900000285,
+          "p95_abs_diff": 0.22080668808000092
+        },
+        "burst_accel_p80_yd_s2": {
+          "n_pairs": 32,
+          "spearman_rho": 0.3280791788856305,
+          "median_abs_diff": 0.3284305441412938,
+          "p95_abs_diff": 1.133108129094714
+        }
+      }
+    },
+    "TE|GAUNTLET_DRILL": {
+      "n_players_with_2plus_attempts": 40,
+      "metrics": {
+        "peak_speed_yd_s": {
+          "n_pairs": 40,
+          "spearman_rho": 0.6613508442776737,
+          "median_abs_diff": 0.1717619048428558,
+          "p95_abs_diff": 0.5166571427971429
+        },
+        "burst_accel_p80_yd_s2": {
+          "n_pairs": 40,
+          "spearman_rho": 0.13658536585365855,
+          "median_abs_diff": 0.25966622354692603,
+          "p95_abs_diff": 0.6309282178792622
+        },
+        "decel_mag_median_yd_s2": {
+          "n_pairs": 37,
+          "spearman_rho": 0.49928876244665715,
+          "median_abs_diff": 0.24865063886058536,
+          "p95_abs_diff": 0.6602860653094351
+        },
+        "speed_retention_ratio": {
+          "n_pairs": 40,
+          "spearman_rho": 0.3185741088180113,
+          "median_abs_diff": 0.06589248409746251,
+          "p95_abs_diff": 0.1701009370540526
+        },
+        "time_to_recover_80pct_s": {
+          "n_pairs": 39,
+          "spearman_rho": 0.4708249258783196,
+          "median_abs_diff": 0.0,
+          "p95_abs_diff": 0.6100001335144044
+        }
+      }
+    },
+    "TE|SHORT_SHUTTLE": {
+      "n_players_with_2plus_attempts": 11,
+      "metrics": {
+        "peak_speed_yd_s": {
+          "n_pairs": 11,
+          "spearman_rho": 0.5454545454545455,
+          "median_abs_diff": 0.31876190431428597,
+          "p95_abs_diff": 1.9771360033428578
+        },
+        "burst_accel_p80_yd_s2": {
+          "n_pairs": 11,
+          "spearman_rho": -0.13636363636363638,
+          "median_abs_diff": 0.5379047916495958,
+          "p95_abs_diff": 2.96513596122477
+        },
+        "decel_mag_median_yd_s2": {
+          "n_pairs": 10,
+          "spearman_rho": 0.7454545454545454,
+          "median_abs_diff": 0.20880618393318362,
+          "p95_abs_diff": 0.896452150255337
+        }
+      }
+    }
+  },
+  "across_cohort_consistency": {
+    "TE|GAUNTLET_DRILL": {
+      "2023": {
+        "n_attempts": 23,
+        "peak_speed_med": 8.495142857571432,
+        "burst_med": 4.219051640886903,
+        "decel_med": 0.9190472295857308,
+        "ret_med": 0.8791541448111763
+      },
+      "2024": {
+        "n_attempts": 26,
+        "peak_speed_med": 8.619952380828568,
+        "burst_med": 4.288334969381768,
+        "decel_med": 0.8100000440571105,
+        "ret_med": 0.8685459193048043
+      },
+      "2025": {
+        "n_attempts": 32,
+        "peak_speed_med": 8.640283330328572,
+        "burst_med": 4.416254330380845,
+        "decel_med": 1.1149983731910673,
+        "ret_med": 0.8059234469200438
+      }
+    },
+    "TE|IN_ROUTE_LEFT": {
+      "2023": {
+        "n_attempts": 11,
+        "peak_speed_med": 7.758571428457139,
+        "burst_med": 4.38523719015064,
+        "decel_med": 1.9552399585192681,
+        "ret_med": 0.7245076410472427
+      },
+      "2024": {
+        "n_attempts": 14,
+        "peak_speed_med": 7.561142857228569,
+        "burst_med": 4.606713393057788,
+        "decel_med": 2.347617893451405,
+        "ret_med": 0.5575857247276321
+      },
+      "2025": {
+        "n_attempts": 18,
+        "peak_speed_med": 7.522195734071425,
+        "burst_med": 4.533612930491505,
+        "decel_med": 2.8600688774941236,
+        "ret_med": 0.5745742120972243
+      }
+    },
+    "TE|FLAT_ROUTE_LEFT": {
+      "2023": {
+        "n_attempts": 12,
+        "peak_speed_med": 8.185476190771428,
+        "burst_med": 4.331427778031221,
+        "decel_med": 0.855952239644882,
+        "ret_med": 0.9305857161638718
+      },
+      "2024": {
+        "n_attempts": 13,
+        "peak_speed_med": 8.288857143057138,
+        "burst_med": 4.171903551903661,
+        "decel_med": 0.9716671407220403,
+        "ret_med": 0.9020468630936496
+      },
+      "2025": {
+        "n_attempts": 17,
+        "peak_speed_med": 8.2618351348,
+        "burst_med": 4.011931906790702,
+        "decel_med": 0.824778968377494,
+        "ret_med": 0.9634366348889745
+      }
+    },
+    "TE|FORTY_YARD_DASH": {
+      "2023": {
+        "n_attempts": 18,
+        "peak_speed_med": 10.428095236142852,
+        "burst_med": 5.353332301633629,
+        "decel_med": 0.7371429070330393,
+        "ret_med": null
+      },
+      "2024": {
+        "n_attempts": 20,
+        "peak_speed_med": 10.502333335142852,
+        "burst_med": 5.641669006982524,
+        "decel_med": 0.7866666542491245,
+        "ret_med": null
+      },
+      "2025": {
+        "n_attempts": 28,
+        "peak_speed_med": 10.354851159285708,
+        "burst_med": 4.9639881209252525,
+        "decel_med": 0.6412466610280987,
+        "ret_med": null
+      }
+    },
+    "DB|BACK_PEDAL_AND_TRANSITION_45_DEGREE_REACTION": {
+      "2023": {
+        "n_attempts": 69,
+        "peak_speed_med": 9.350761904457139,
+        "burst_med": 2.7733325845241374,
+        "decel_med": 2.051667246696537,
+        "ret_med": 0.4891788934121978
+      },
+      "2024": {
+        "n_attempts": 99,
+        "peak_speed_med": 9.112666666485715,
+        "burst_med": 2.8442851180572664,
+        "decel_med": 0.7820237906940202,
+        "ret_med": 0.972087026543744
+      },
+      "2025": {
+        "n_attempts": 73,
+        "peak_speed_med": 9.044495464599997,
+        "burst_med": 3.0028922384126755,
+        "decel_med": 1.912913343057479,
+        "ret_med": 0.5009627046045776
+      }
+    },
+    "DB|BOX_DRILL": {
+      "2023": {
+        "n_attempts": 36,
+        "peak_speed_med": 7.60799999962857,
+        "burst_med": 2.8833821064004903,
+        "decel_med": 2.2723800733545847,
+        "ret_med": 0.3988257899778713
+      },
+      "2024": {
+        "n_attempts": 51,
+        "peak_speed_med": 7.515619047914288,
+        "burst_med": 2.5423817639298223,
+        "decel_med": 2.354285698007475,
+        "ret_med": 0.3436593047384801
+      },
+      "2025": {
+        "n_attempts": 38,
+        "peak_speed_med": 7.492344311000002,
+        "burst_med": 2.6251453569296896,
+        "decel_med": 2.4854234995688747,
+        "ret_med": 0.3620999134225756
+      }
+    }
+  },
+  "feature_distributions_all_valid_attempts": {
+    "peak_speed_yd_s": {
+      "n": 6307,
+      "min": 1.0379999999428566,
+      "p01": 4.544001005766859,
+      "p50": 7.912570844171425,
+      "p99": 11.309559999325709,
+      "max": 11.860056124571424
+    },
+    "burst_accel_p80_yd_s2": {
+      "n": 6292,
+      "min": 0.3000953593089869,
+      "p01": 1.1140567306834983,
+      "p50": 4.059289585597361,
+      "p99": 6.2974847930707485,
+      "max": 10.297236698972986
+    },
+    "decel_mag_median_yd_s2": {
+      "n": 4868,
+      "min": 0.5157147762525085,
+      "p01": 0.5856357157855512,
+      "p50": 1.6928569382463232,
+      "p99": 5.109202304059696,
+      "max": 6.539999567147724
+    },
+    "turn_duration_s": {
+      "n": 3962,
+      "min": 0.09999990463256836,
+      "p01": 0.39999985694885254,
+      "p50": 1.2999999523162842,
+      "p99": 3.5,
+      "max": 10.599999904632568
+    },
+    "speed_retention_ratio": {
+      "n": 3962,
+      "min": 0.015454906698450524,
+      "p01": 0.07138781694106591,
+      "p50": 0.5533760703150765,
+      "p99": 1.0,
+      "max": 1.0
+    },
+    "reaccel_1s_delta_yd_s": {
+      "n": 3820,
+      "min": -3.56457142862857,
+      "p01": -1.1921873056448569,
+      "p50": 2.028306373442856,
+      "p99": 5.588079048055141,
+      "max": 6.080761904599997
+    },
+    "time_to_recover_80pct_s": {
+      "n": 3803,
+      "min": 0.0,
+      "p01": 0.0,
+      "p50": 0.40000009536743164,
+      "p99": 3.799999952316284,
+      "max": 8.700000047683716
+    }
+  }
+}

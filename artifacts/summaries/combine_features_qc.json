@@ -1,0 +1,386 @@
+{
+  "feature_version": "1.0.0",
+  "generated_utc": "2026-12-16T14:35:32Z",
+  "output_parquet": "data/processed/combine_features.parquet",
+  "row_count": 4986,
+  "unique_players": 510,
+  "unique_canonical_drills": 53,
+  "logical_hash": "ab0a24367e0f313dce7b97afa396d5b73a9e164eed672adb5d315ed1464c85a4",
+  "total_attempts_processed": 6310,
+  "total_valid_attempts": 6307,
+  "rejected_attempt_reasons": {
+    "STATIONARY_OR_NO_START": 3
+  },
+  "smoothing_sensitivity": {
+    "burst_accel_abs_diff_median_p95": [
+      0.023714059719950775,
+      0.12614635845343292
+    ],
+    "peak_speed_abs_diff_median_p95": [
+      0.001999999714291434,
+      0.01028571417428612
+    ]
+  },
+  "position_drill_completeness": {
+    "DB|BACK_PEDAL_AND_90_DEGREE_BREAK_TO_BALL": {
+      "players": 122,
+      "valid_players": 122,
+      "ge2_valid_players": 2,
+      "burst_valid": 122,
+      "decel_valid": 96,
+      "turn_valid": 122,
+      "recov_valid": 122
+    },
+    "DB|BACK_PEDAL_AND_TRANSITION_45_DEGREE_REACTION": {
+      "players": 122,
+      "valid_players": 122,
+      "ge2_valid_players": 119,
+      "burst_valid": 122,
+      "decel_valid": 80,
+      "turn_valid": 76,
+      "recov_valid": 75
+    },
+    "DB|BOX_DRILL": {
+      "players": 122,
+      "valid_players": 122,
+      "ge2_valid_players": 3,
+      "burst_valid": 122,
+      "decel_valid": 122,
+      "turn_valid": 122,
+      "recov_valid": 122
+    },
+    "DB|FORTY_YARD_DASH": {
+      "players": 102,
+      "valid_players": 102,
+      "ge2_valid_players": 93,
+      "burst_valid": 102,
+      "decel_valid": 11,
+      "turn_valid": 2,
+      "recov_valid": 2
+    },
+    "DB|GAUNTLET_DRILL": {
+      "players": 119,
+      "valid_players": 119,
+      "ge2_valid_players": 4,
+      "burst_valid": 119,
+      "decel_valid": 112,
+      "turn_valid": 114,
+      "recov_valid": 113
+    },
+    "DB|LINE_DRILL": {
+      "players": 118,
+      "valid_players": 118,
+      "ge2_valid_players": 99,
+      "burst_valid": 118,
+      "decel_valid": 80,
+      "turn_valid": 1,
+      "recov_valid": 0
+    },
+    "DB|SHORT_SHUTTLE": {
+      "players": 28,
+      "valid_players": 28,
+      "ge2_valid_players": 8,
+      "burst_valid": 28,
+      "decel_valid": 28,
+      "turn_valid": 25,
+      "recov_valid": 25
+    },
+    "DB|TERYL_AUSTIN_DRILL_1": {
+      "players": 101,
+      "valid_players": 101,
+      "ge2_valid_players": 2,
+      "burst_valid": 101,
+      "decel_valid": 101,
+      "turn_valid": 101,
+      "recov_valid": 101
+    },
+    "DB|TERYL_AUSTIN_DRILL_2": {
+      "players": 111,
+      "valid_players": 111,
+      "ge2_valid_players": 2,
+      "burst_valid": 111,
+      "decel_valid": 111,
+      "turn_valid": 111,
+      "recov_valid": 111
+    },
+    "DB|THREE_CONE_DRILL": {
+      "players": 24,
+      "valid_players": 24,
+      "ge2_valid_players": 7,
+      "burst_valid": 24,
+      "decel_valid": 24,
+      "turn_valid": 24,
+      "recov_valid": 24
+    },
+    "DB|W_DRILL": {
+      "players": 121,
+      "valid_players": 121,
+      "ge2_valid_players": 3,
+      "burst_valid": 121,
+      "decel_valid": 121,
+      "turn_valid": 113,
+      "recov_valid": 113
+    },
+    "DL|BACK_PEDAL_AND_REACT": {
+      "players": 59,
+      "valid_players": 59,
+      "ge2_valid_players": 3,
+      "burst_valid": 59,
+      "decel_valid": 59,
+      "turn_valid": 59,
+      "recov_valid": 59
+    },
+    "DL|BODY_CONTROL_DRILL": {
+      "players": 111,
+      "valid_players": 111,
+      "ge2_valid_players": 2,
+      "burst_valid": 111,
+      "decel_valid": 100,
+      "turn_valid": 82,
+      "recov_valid": 81
+    },
+    "DL|FORTY_YARD_DASH": {
+      "players": 93,
+      "valid_players": 93,
+      "ge2_valid_players": 84,
+      "burst_valid": 93,
+      "decel_valid": 28,
+      "turn_valid": 0,
+      "recov_valid": 0
+    },
+    "DL|FOUR_BAG_AGILITY_DRILL": {
+      "players": 112,
+      "valid_players": 112,
+      "ge2_valid_players": 0,
+      "burst_valid": 111,
+      "decel_valid": 112,
+      "turn_valid": 111,
+      "recov_valid": 111
+    },
+    "DL|FOUR_BAG_SHUFFLE_DRILL": {
+      "players": 3,
+      "valid_players": 3,
+      "ge2_valid_players": 0,
+      "burst_valid": 3,
+      "decel_valid": 3,
+      "turn_valid": 3,
+      "recov_valid": 3
+    },
+    "DL|FRONT_START_WAVE_DRILL_AND_LATERAL_REACTION": {
+      "players": 112,
+      "valid_players": 112,
+      "ge2_valid_players": 0,
+      "burst_valid": 112,
+      "decel_valid": 112,
+      "turn_valid": 109,
+      "recov_valid": 109
+    },
+    "DL|PASS_RUSH_DRILL": {
+      "players": 118,
+      "valid_players": 118,
+      "ge2_valid_players": 106,
+      "burst_valid": 118,
+      "decel_valid": 99,
+      "turn_valid": 107,
+      "recov_valid": 107
+    },
+    "DL|RUN_AND_CLUB_DRILL": {
+      "players": 112,
+      "valid_players": 112,
+      "ge2_valid_players": 1,
+      "burst_valid": 111,
+      "decel_valid": 112,
+      "turn_valid": 112,
+      "recov_valid": 112
+    },
+    "DL|RUN_THE_HOOP_DRILL": {
+      "players": 109,
+      "valid_players": 109,
+      "ge2_valid_players": 10,
+      "burst_valid": 109,
+      "decel_valid": 109,
+      "turn_valid": 109,
+      "recov_valid": 109
+    },
+    "DL|SHORT_SHUTTLE": {
+      "players": 38,
+      "valid_players": 38,
+      "ge2_valid_players": 4,
+      "burst_valid": 38,
+      "decel_valid": 38,
+      "turn_valid": 36,
+      "recov_valid": 35
+    },
+    "DL|SHORT_ZONE_BREAKS": {
+      "players": 40,
+      "valid_players": 40,
+      "ge2_valid_players": 39,
+      "burst_valid": 40,
+      "decel_valid": 40,
+      "turn_valid": 39,
+      "recov_valid": 39
+    },
+    "DL|SHORT_ZONE_BREAK_FLAT_WHEEL": {
+      "players": 20,
+      "valid_players": 20,
+      "ge2_valid_players": 0,
+      "burst_valid": 18,
+      "decel_valid": 20,
+      "turn_valid": 20,
+      "recov_valid": 20
+    },
+    "DL|SHORT_ZONE_BREAK_FORWARD": {
+      "players": 20,
+      "valid_players": 20,
+      "ge2_valid_players": 0,
+      "burst_valid": 20,
+      "decel_valid": 16,
+      "turn_valid": 20,
+      "recov_valid": 20
+    },
+    "DL|SHORT_ZONE_BREAK_INSIDE": {
+      "players": 18,
+      "valid_players": 18,
+      "ge2_valid_players": 0,
+      "burst_valid": 18,
+      "decel_valid": 18,
+      "turn_valid": 18,
+      "recov_valid": 18
+    },
+    "DL|SHUFFLE_SPRINT_AND_COD_DRILL": {
+      "players": 4,
+      "valid_players": 4,
+      "ge2_valid_players": 0,
+      "burst_valid": 4,
+      "decel_valid": 4,
+      "turn_valid": 4,
+      "recov_valid": 4
+    },
+    "DL|THREE_CONE_DRILL": {
+      "players": 45,
+      "valid_players": 45,
+      "ge2_valid_players": 12,
+      "burst_valid": 45,
+      "decel_valid": 45,
+      "turn_valid": 45,
+      "recov_valid": 45
+    },
+    "DL|WAVE_DRILL": {
+      "players": 4,
+      "valid_players": 4,
+      "ge2_valid_players": 0,
+      "burst_valid": 4,
+      "decel_valid": 4,
+      "turn_valid": 4,
+      "recov_valid": 4
+    },
+    "TE|BLOCK_EXPLOSION": {
+      "players": 39,
+      "valid_players": 38,
+      "ge2_valid_players": 1,
+      "burst_valid": 35,
+      "decel_valid": 21,
+      "turn_valid": 15,
+      "recov_valid": 4
+    },
+    "TE|CORNER_ROUTE": {
+      "players": 30,
+      "valid_players": 30,
+      "ge2_valid_players": 29,
+      "burst_valid": 30,
+      "decel_valid": 30,
+      "turn_valid": 8,
+      "recov_valid": 6
+    },
+    "TE|END_ZONE_FADE_RIGHT": {
+      "players": 28,
+      "valid_players": 28,
+      "ge2_valid_players": 7,
+      "burst_valid": 28,
+      "decel_valid": 25,
+      "turn_valid": 0,
+      "recov_valid": 0
+    },
+    "TE|FLAT_ROUTE_LEFT": {
+      "players": 42,
+      "valid_players": 42,
+      "ge2_valid_players": 0,
+      "burst_valid": 42,
+      "decel_valid": 23,
+      "turn_valid": 41,
+      "recov_valid": 41
+    },
+    "TE|FORTY_YARD_DASH": {
+      "players": 34,
+      "valid_players": 34,
+      "ge2_valid_players": 32,
+      "burst_valid": 34,
+      "decel_valid": 8,
+      "turn_valid": 0,
+      "recov_valid": 0
+    },
+    "TE|GAUNTLET_DRILL": {
+      "players": 41,
+      "valid_players": 41,
+      "ge2_valid_players": 40,
+      "burst_valid": 41,
+      "decel_valid": 41,
+      "turn_valid": 41,
+      "recov_valid": 41
+    },
+    "TE|HOOK_ROUTE_RIGHT": {
+      "players": 41,
+      "valid_players": 41,
+      "ge2_valid_players": 4,
+      "burst_valid": 41,
+      "decel_valid": 41,
+      "turn_valid": 28,
+      "recov_valid": 26
+    },
+    "TE|IN_ROUTE_LEFT": {
+      "players": 40,
+      "valid_players": 40,
+      "ge2_valid_players": 3,
+      "burst_valid": 40,
+      "decel_valid": 40,
+      "turn_valid": 40,
+      "recov_valid": 40
+    },
+    "TE|OVER_SHOULDER_ADJUST": {
+      "players": 42,
+      "valid_players": 42,
+      "ge2_valid_players": 4,
+      "burst_valid": 42,
+      "decel_valid": 40,
+      "turn_valid": 1,
+      "recov_valid": 1
+    },
+    "TE|SHORT_SHUTTLE": {
+      "players": 21,
+      "valid_players": 21,
+      "ge2_valid_players": 11,
+      "burst_valid": 21,
+      "decel_valid": 21,
+      "turn_valid": 20,
+      "recov_valid": 20
+    },
+    "TE|THREE_CONE_DRILL": {
+      "players": 19,
+      "valid_players": 19,
+      "ge2_valid_players": 7,
+      "burst_valid": 19,
+      "decel_valid": 19,
+      "turn_valid": 19,
+      "recov_valid": 19
+    },
+    "TE|WHEEL_ROUTE_LEFT": {
+      "players": 40,
+      "valid_players": 40,
+      "ge2_valid_players": 5,
+      "burst_valid": 40,
+      "decel_valid": 34,
+      "turn_valid": 2,
+      "recov_valid": 2
+    }
+  }
+}

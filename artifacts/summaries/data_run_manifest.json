@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0.0",
+  "generated_utc": "2026-12-16T14:35:32Z",
+  "feature_version": "1.0.0",
+  "script_hashes": {
+    "execution/extract_combine_features.py": "da681bf4d39e04db293e4d102eada445938ef329fcef35470db81775f29d3f36",
+    "src/kinematics.py": "5c425ade7dc54e394caf5248ac79ffb0fef838175ff7d5a29f82ef5d04e19f58"
+  },
+  "inputs": {
+    "players.csv": {
+      "bytes": 47301,
+      "sha256": "2cd7e0309e7aa40533028dc537c2c877dbedbe0fdb14f337fc18af31a5861c12"
+    },
+    "combine_results.csv": {
+      "bytes": 41020,
+      "sha256": "e4773ef68167d508f3916d446cd411dfd77a87e5765d3babcb986201fb143b86"
+    },
+    "combine_tracking.csv": {
+      "bytes": 83788174,
+      "sha256": "541c69f6629f5f803b08033c5c386735582120973562134b2c1e7ec6553fb0d3"
+    }
+  },
+  "output": {
+    "combine_features.parquet": {
+      "row_count": 4986,
+      "logical_hash": "ab0a24367e0f313dce7b97afa396d5b73a9e164eed672adb5d315ed1464c85a4"
+    }
+  },
+  "drill_aliases_applied": {
+    "OVER_THE_SHOULDER_ADJUST": "OVER_SHOULDER_ADJUST",
+    "LINE": "LINE_DRILL",
+    "PASS_PRO-MIRROR_DRILL": "PASS_PRO_MIRROR_DRILL"
+  },
+  "outcome_data_accessed": false
+}

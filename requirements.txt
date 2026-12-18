@@ -1,0 +1,9 @@
+# Pinned reproducible dependencies for NFL Big Data Bowl 2027 (Data Workstream)
+# Verified on Python 3.11.9 (macOS arm64)
+numpy==1.26.4
+scipy==1.17.0
+pyarrow==23.0.1
+pandas==3.0.2
+matplotlib==3.10.8
+pytest==8.3.5
+jsonschema==4.23.0

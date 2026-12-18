@@ -1,0 +1,49 @@
+# Restricted competition raw and processed datasets
+nfl-big-data-bowl-2027/
+data/raw/
+data/processed/
+
+# Private project memory and local IDE/Obsidian state
+.obsidian-memory/
+.obsidian/
+
+# Scratch, caches, virtual environments, and secrets
+.tmp/
+.venv/
+.env
+.env.*
+credentials.json
+token.json
+kaggle.json
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.DS_Store
+
+# Generated private QA plots (aggregate JSON/MD summaries reviewed separately)
+artifacts/qa_plots/
+
+
+# Ignore the user-based private agents and Data Engineer docs - DO NOT TRACK
+01_DATA_AGENT_KNOWLEDGE/
+02_DATA_AGENT_PLANNING/
+03_DATA_AGENT_EXECUTION/
+04_DATA_AGENT_REVIEW/
+05_DATA_AGENT_EVOLVING/
+06_DATA_AGENT_COMMUNICATION/
+07_DATA_AGENT_COLLABORATION/
+08_DATA_AGENT_TOOLING/
+01_DATA_AGENT_KNOWLEDGE.md
+02_DATA_AGENT_MASTER_PLAN.md
+03_GENERATE_VERIFICATION_REPORT.md
+AGENTS_nfl.md
+DATA_HANDOFF.md
+DATA_VALIDATION_REPORT.md
+DATA_VERIFICATION_SUMMARY.md
+REPRODUCIBILITY.md
+TEAM_PENDING_DECISIONS.md
+done_summary_file.md
+final_correction.md
+final_plan_file.md
+!TEAMMATE_2_AGENT_HANDOFF.md

@@ -1,0 +1,7 @@
+game_id,play_id,nfl_id,play_nullified_by_penalty,route_ran,target,rec_yards,yards_after_catch,lined_up_position
+91001,1,9001,N,CROSS,true,12,4,TE
+92001,1,9001,N,IN,true,15,5,TE
+92001,2,9001,N,FLAT,false,NA,NA,SLOT_WR
+92002,1,9002,N,IN,true,9,2,TE
+92001,3,9003,N,NA,false,NA,NA,CB
+92002,3,9004,N,NA,false,NA,NA,EDGE
