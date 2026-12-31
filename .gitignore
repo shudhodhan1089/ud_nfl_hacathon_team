@@ -1,31 +1,48 @@
-# Restricted competition raw and processed datasets
-nfl-big-data-bowl-2027/
-data/raw/
-data/processed/
+# Competition inputs and generated research outputs
+/nfl-big-data-bowl-2027/
+/data/
+/artifacts/
+/figures/
+*.csv
+*.parquet
+*.zip
+*.feather
+!tests/fixtures/synthetic_combine_bundle/*.csv
 
-# Private project memory and local IDE/Obsidian state
-.obsidian-memory/
-.obsidian/
-
-# Scratch, caches, virtual environments, and secrets
-.tmp/
+# Local environments, caches and credentials
+venv/
 .venv/
+.tmp/
 .env
 .env.*
 credentials.json
 token.json
 kaggle.json
 __pycache__/
-*.pyc
-*.pyo
+*.py[cod]
 .pytest_cache/
+.ipynb_checkpoints/
 .DS_Store
+.obsidian-memory/
+.obsidian/
 
-# Generated private QA plots (aggregate JSON/MD summaries reviewed separately)
-artifacts/qa_plots/
+# Earlier drafts and local working notes retained outside Git
+/docs/rookie_example.png
+/docs/rookie_eligibility.png
+/CODEX_T2_01.md
+/TEAMMATE_2_AGENT_HANDOFF.md
+/research/agent_state.md
+/research/NFL_Data_Statistics.md
+/research/eda_report.md
+/research/executive_summary.md
+/research/final_results.md
+/research/final_submission.md
+/research/limitations.md
+/research/methodology.md
+/research/scope_decision.md
+/research/speed_translation.md
 
-
-# Ignore the user-based private agents and Data Engineer docs - DO NOT TRACK
+# Private planning files
 01_DATA_AGENT_KNOWLEDGE/
 02_DATA_AGENT_PLANNING/
 03_DATA_AGENT_EXECUTION/
@@ -46,4 +63,3 @@ TEAM_PENDING_DECISIONS.md
 done_summary_file.md
 final_correction.md
 final_plan_file.md
-!TEAMMATE_2_AGENT_HANDOFF.md

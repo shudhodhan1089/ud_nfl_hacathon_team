@@ -1,0 +1,101 @@
+﻿# 5 · Scouting exhibits
+The movement signal is clearest on vertical routes. Adding sensor speed to the conventional tests provides no consistent improvement in rookie performance forecasts.
+# %%
+ink,sea,amber,muted = "#12304a","#00796f","#b3491c","#50677c"
+plt.rcParams.update({"font.size":12,"text.color":ink,"axes.labelcolor":ink,
+    "xtick.color":muted,"ytick.color":ink,"axes.spines.top":False,
+    "axes.spines.right":False,"axes.spines.left":False,"axes.edgecolor":"#b5c7ce"})
+def panel(num,title,sub):
+    fig = plt.figure(figsize=(10,5.3))
+    fig.text(.05,.91,f"{num:02d}    /    {title}",fontsize=19,weight="bold")
+    fig.text(.05,.835,sub,color=muted)
+    ax = fig.add_axes([.21,.16,.73,.60])
+    ax.grid(axis="x",color="#e2ebee")
+    ax.set_axisbelow(True)
+    ax.tick_params(axis="y",length=0,pad=10)
+    return ax
+
+def finish(name):
+    file = figdir/(name+".png")
+    plt.savefig(file,dpi=150,facecolor="white")
+    plt.close()
+    display(Image(filename=str(file),width=850))
+
+ax = panel(1,"One sprint, two football questions","2023–25 rookie receivers   /   57 players   /   equal weight per player")
+ax.set_position([.04,.08,.92,.69])
+ax.axis("off")
+for y0,color,title,left,right in [
+    (.72,ink,"PREDICTION","Combine tests\nwith or without P90","Held-out target rate,\nseparation and speed"),
+    (.26,sea,"EXPLORATION","Combine P90 +\nsnap-to-throw tracks","Player correlations\nby route family")]:
+    ax.text(.01,y0,title,color=color,weight="bold",va="center")
+    for x0,txt in [(.245,left),(.65,right)]:
+        ax.text(x0,y0,txt,va="center",fontsize=14,linespacing=1.6,
+                bbox=dict(boxstyle="round,pad=.8",fc="#edf5f6",ec="none"))
+    ax.annotate("",(.61,y0),(.515,y0),arrowprops=dict(arrowstyle="->",lw=2,color=color))
+finish("workflow")
+
+ax = panel(2,"Who reached the analysis?","First failed requirement removes a player from every later step.")
+ax.barh(range(5),counts,color=[ink]*4+[sea],height=.62)
+for i,n0 in enumerate(counts):
+    ax.text(n0-2,i,str(n0),ha="right",va="center",color="white",weight="bold")
+    if i:
+        ax.text(n0+2,i,f"−{counts[i-1]-n0}",va="center",color=amber)
+ax.set(yticks=range(5),yticklabels=["Combine WRs","Rookie game","≥50 routes","Complete tests","Valid sensor"],xlabel="Receivers")
+ax.invert_yaxis()
+finish("eligibility")
+
+def forest(ax,values,labels):
+    ax.axvline(0,color=muted,lw=1)
+    for i,(m,l,h) in enumerate(values):
+        color = sea if l>0 else amber
+        ax.plot([l,h],[i,i],lw=3,color=color)
+        ax.scatter(m,i,s=90,color=color,zorder=3)
+        ax.text(h+.025,i,f"{m:.2f}",va="center",weight="bold")
+    ax.set(yticks=range(len(labels)),yticklabels=labels,ylim=(len(labels)-.45,-.55))
+
+ax = panel(3,"Speed repeats more reliably than burst","82 receivers with paired forty attempts   /   95% player bootstrap intervals")
+forest(ax,rel,["P90 speed","Smoothed peak","Raw peak","Burst acceleration"])
+ax.set(xlim=(-.32,1.11),xlabel="Absolute agreement across attempts · ICC(A,1)")
+finish("reliability")
+
+ax = panel(4,"Faster sprinters tend to run faster routes","57 receivers   /   12,712 valid windows   /   each point represents one player")
+ax.scatter(d["combine"],d.p90,s=58,color=sea,alpha=.8,edgecolor="white")
+ax.set(xlabel="Combine forty P90 (yd/s)",ylabel="Median route P90 (yd/s)")
+ax.text(.03,.91,"Pearson r = 0.40",transform=ax.transAxes,weight="bold")
+finish("scatter")
+
+ax = panel(5,"Translation varies by route family","57 receivers in each family   /   95% pointwise player bootstrap intervals")
+t = results.query("x=='combine' and y=='p90' and method=='r'").set_index("family").loc[["vertical","breaking","short"]]
+forest(ax,t[["estimate","low","high"]].values,[f"{k.title()}\n{int(n):,} routes" for k,n in zip(t.index,t.routes)])
+ax.set(xlim=(-.25,.75),xlabel="Pearson r · Combine P90 and median route P90")
+finish("forest")
+
+ax = panel(6,"Little evidence of a forecasting gain","57 held-out receivers   /   traditional inputs vs traditional inputs plus P90")
+vals = [[z[k] for k in ["percent","percent_low","percent_high"]] for z in comparisons+[gain]]
+ax.axvline(0,color=ink)
+for i,(m,l,h) in enumerate(vals):
+    color = amber if m<0 else sea
+    ax.plot([l,h],[i,i],lw=3,color=color)
+    ax.scatter(m,i,color=color,s=85,zorder=3)
+    ax.text(m,i-.19,f"{m:+.2f}%",ha="center",weight="bold")
+ax.set(yticks=range(3),yticklabels=["Target rate","Separation","Game speed"],ylim=(2.5,-.6),xlim=(-6,9),
+       xlabel="Relative MAE reduction (%)     ← higher error          lower error →")
+finish("prediction")
+
+ax = panel(7,"Typical routes use part of sprint speed","57 player ratios   /   game P90 divided by Combine P90")
+ax.hist(100*d.ratio,bins=10,color=sea,edgecolor="white")
+ax.axvline(100*d.ratio.median(),color=amber,lw=2)
+ax.text(.03,.9,f"Median {d.ratio.median():.1%}",transform=ax.transAxes,color=amber,weight="bold")
+ax.set(xlabel="Utilization (%)",ylabel="Receivers")
+finish("utilization")
+
+ax = panel(8,"What a receiver covers before the throw","Three actual paths   /   aligned at the snap   /   offense moves right")
+ax.set_position([.12,.17,.80,.58])
+for (label,xy),color in zip(paths.items(),[ink,sea,amber]):
+    ax.plot(*xy.T,lw=3,label=label,color=color)
+    ax.scatter(*xy[-1],color=color,s=75)
+ax.scatter(0,0,color="white",edgecolor=ink,s=80,zorder=5)
+ax.set_aspect("equal",adjustable="datalim")
+ax.set(xlabel="Downfield displacement (yd)",ylabel="Lateral (yd)")
+ax.legend(frameon=False,loc="upper left")
+finish("paths")
